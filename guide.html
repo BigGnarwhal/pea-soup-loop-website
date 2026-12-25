@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use Pea Soup Loop</title>
+<meta name="description" content="Learn step sequencing from nothing in eight short lessons you can play in the page, then look up what every Pea Soup Loop control does.">
+<meta name="theme-color" content="#9BBC0F">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="assets/style.css">
+<script type="module" src="js/guide.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a href="./"><img src="assets/icon-180.png" alt="" width="40" height="40"><span>Pea Soup Loop</span></a>
+</header>
+<div class="wrap guide">
+<nav aria-label="Guide">
+  <h3>Lessons</h3>
+  <ol>
+    <li><a href="#beat">Make a beat</a></li>
+    <li><a href="#notes">Shape a note</a></li>
+    <li><a href="#moods">Pick a mood</a></li>
+    <li><a href="#layers">Stack four layers</a></li>
+    <li><a href="#pages">Add a page</a></li>
+    <li><a href="#sound">Change sound and speed</a></li>
+    <li><a href="#stuck">Get unstuck</a></li>
+    <li><a href="#share">Save and share</a></li>
+  </ol>
+  <ul>
+    <li><a href="#controls">Every control</a></li>
+    <li><a href="#help">If something seems wrong</a></li>
+    <li><a href="#words">Words you’ll meet elsewhere</a></li>
+  </ul>
+</nav>
+<main id="main">
+  <h1>How to use Pea Soup Loop</h1>
+  <p>You don’t need to know any music. Each lesson has a small working piece of the app, so turn your sound on and do the steps right here. The same taps work in the app.</p>
+  <p>In a hurry? Skip to <a href="#controls">every control</a>.</p>
+  <details class="jump"><summary>All lessons and lookups</summary>
+  <ol>
+    <li><a href="#beat">Make a beat</a></li>
+    <li><a href="#notes">Shape a note</a></li>
+    <li><a href="#moods">Pick a mood</a></li>
+    <li><a href="#layers">Stack four layers</a></li>
+    <li><a href="#pages">Add a page</a></li>
+    <li><a href="#sound">Change sound and speed</a></li>
+    <li><a href="#stuck">Get unstuck</a></li>
+    <li><a href="#share">Save and share</a></li>
+  </ol>
+  <ul>
+    <li><a href="#controls">Every control</a></li>
+    <li><a href="#help">If something seems wrong</a></li>
+    <li><a href="#words">Words you’ll meet elsewhere</a></li>
+  </ul>
+  </details>
+  <noscript><p>The playable grids need JavaScript. Everything else on this page works without it.</p></noscript>
+
+  <section id="beat">
+    <h2>1. Make a beat</h2>
+    <p>A step sequencer is a row of moments. Here there are eight, called steps, and they run left to right. You choose what happens on each one.</p>
+    <p>When you press Play, a dark column moves across the steps. Whatever it touches, you hear. After step 8 it goes back to step 1, and that is the loop.</p>
+    <p>Drums are the easiest place to start, because each row is just one drum. Tap a square to add a hit. Tap the hit again to remove it.</p>
+    <div data-lesson="beat" aria-label="Lesson 1 grid"></div>
+    <p>The stronger line down the middle splits the page into two halves of four steps. If you count “1, 2, 3, 4” along with the loop, your counts land on steps 1, 3, 5 and 7. The steps between them are the “and”: 1 and 2 and 3 and 4 and.</p>
+  </section>
+
+  <section id="notes">
+    <h2>2. Shape a note</h2>
+    <p>This is the Lead layer, which plays a tune. Higher squares are higher notes. Three gestures do everything:</p>
+    <ul>
+      <li><strong>Tap</strong> an empty square to add a note. Tap a note to remove it.</li>
+      <li><strong>Slide right</strong> from a note to make it longer. Slide back left to make it shorter.</li>
+      <li><strong>Hold</strong> a note for about half a second to open its card, with length, loudness and repeats.</li>
+    </ul>
+    <div data-lesson="notes" aria-label="Lesson 2 grid"></div>
+    <p>You can read a note by its look. Loud notes fill their square. Soft notes are a checkerboard. Thin lines cut a repeating note into the number of times it plays.</p>
+    <p>Repeats share the note’s length. A one-step note set to 2 x plays twice in that one step, so it goes twice as fast. A note stops at the edge of the page or at the next note in its row. Drum hits can be loud, soft or repeated, but not longer.</p>
+  </section>
+
+  <section id="moods">
+    <h2>3. Pick a mood</h2>
+    <p>A piano has twelve different notes before the pattern repeats. Playing all of them at random sounds like a cat on the keys. A <em>scale</em> is a smaller set that belongs together, and in the app each mood is a scale.</p>
+    <p>The eight rows are the seven notes of that scale, low to high, with the first note again at the top. When you change the mood, the squares stay where they are and the rows change their notes.</p>
+    <div data-lesson="moods" aria-label="Lesson 3 grid"></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Mood</th><th>How it feels</th><th>Rows from C, low to high</th></tr></thead>
+      <tbody>
+        <tr><th>Bright</th><td>Happy, open, settled. Musicians call it <em>major</em>.</td><td data-mood="bright">C D E F G A B C</td></tr>
+        <tr><th>Dark</th><td>Sad or serious. Three notes sit one piano key lower than in Bright. This is <em>natural minor</em>.</td><td data-mood="dark">C D <b>Eb</b> F G <b>Ab</b> <b>Bb</b> C</td></tr>
+        <tr><th>Dreamy</th><td>Bright, but floating. Only one note is different: the fourth is one key higher. This is <em>lydian</em>.</td><td data-mood="dreamy">C D E <b>F#</b> G A B C</td></tr>
+        <tr><th>Spooky</th><td>Tense, like a film villain. The second and sixth are one key lower than in Bright, which leaves wide gaps beside them. One name for it is <em>double harmonic major</em>.</td><td data-mood="spooky">C <b>Db</b> E F G <b>Ab</b> B C</td></tr>
+      </tbody>
+    </table></div>
+    <p>The dark labels mark what changed from Bright. A # means one key higher and a b means one key lower.</p>
+    <p>The <strong>starting note</strong> is the note on the bottom row. Moving it lifts or lowers the whole loop and keeps its shape, which helps if you want to sing or play along.</p>
+    <p>Every row fits the mood, but two rows right next to each other can still rub when they play at the same time. If a stack sounds sour, leave an empty row between its notes.</p>
+  </section>
+
+  <section id="layers">
+    <h2>4. Stack four layers</h2>
+    <p>A loop has four layers that play together, and you edit one at a time. Each has a job:</p>
+    <ul>
+      <li><strong>Drums</strong> keep time.</li>
+      <li><strong>Bass</strong> plays few, low notes. It tells your ear where home is.</li>
+      <li><strong>Harmony</strong> fills the middle, often with a few notes at once. That is a chord.</li>
+      <li><strong>Lead</strong> is the tune, the part you would hum.</li>
+    </ul>
+    <p>There’s no fixed order, but drums, bass, harmony, then lead works well, because each one gives the next something to sit on. The beat is already here. Press Play and build the rest.</p>
+    <div data-lesson="layers" aria-label="Lesson 4 grid"></div>
+    <p>The thin outlines are notes from your other layers. Drums don’t show, because their rows aren’t notes. For a Lead that fits, start on a row that has an outline.</p>
+    <p>Lost in the sound? <strong>Hear all layers</strong> switches to <strong>Hear only</strong> the layer you’re on. It follows you when you change layers.</p>
+  </section>
+
+  <section id="pages">
+    <h2>5. Add a page</h2>
+    <p>Eight steps go by fast. Pages make the loop longer: page 1 plays, then page 2, and after the last page it starts again. You can have up to eight.</p>
+    <p>Don’t start page 2 from nothing. Copy page 1 and change a little of it. The part that repeats feels familiar, and the part that changes feels like it’s going somewhere.</p>
+    <div data-lesson="pages" aria-label="Lesson 5 grid"></div>
+    <p>A small bar marks the page being heard. The grid stays on the page you chose, so you can edit page 2 while page 1 plays.</p>
+    <p><strong>Clear page</strong> empties all four layers on the page. Once a page is empty, the same button says <strong>Remove page</strong>. <strong>Undo</strong> brings either one back.</p>
+  </section>
+
+  <section id="sound">
+    <h2>6. Change sound and speed</h2>
+    <p>Each layer has its own sound. Lead, Harmony and Bass have six to choose from, and Drums have four kits. The notes stay the same.</p>
+    <p>Speed is counted in beats per minute, and two steps make one beat. At 60 there is one beat each second. The app goes from 60 to 200.</p>
+    <div data-lesson="sound" aria-label="Lesson 6 grid"></div>
+    <p>As a rough guide, 60 to 90 feels slow and heavy, 100 to 130 feels like walking or dancing, and over 150 feels like a boss fight. In the app, tap <strong>Sound</strong> under the pages for sounds. Speed is in Settings, at the top right. It moves one at a time there, and holding the button keeps it going.</p>
+  </section>
+
+  <section id="stuck">
+    <h2>7. Get unstuck</h2>
+    <p><strong>Write a part for me</strong> fills the current layer, on the current page, with something that fits. It replaces what was there, and Undo brings it back.</p>
+    <p>For everything but drums, it builds on the first Bass note on that page. So write the bass first, or have it written, and the other layers will follow it.</p>
+    <div data-lesson="stuck" aria-label="Lesson 7 grid"></div>
+    <p>In the app, the button is on the Sound card.</p>
+    <h3>Or take a finished loop apart</h3>
+    <p>The app comes with eight starter loops. Play one, look at a single layer, and work out why it sounds the way it does. In the app you get your own copy, so you can’t break the original.</p>
+    <div data-lesson="starters" aria-label="Starter loops"></div>
+  </section>
+
+  <section id="share">
+    <h2>8. Save and share</h2>
+    <p>There is no save button. The app saves about a second after each change. To see your loops, tap the loop’s name at the top left. There you can rename this one, start another, or open an old one.</p>
+    <h3>Send a file</h3>
+    <p><strong>Share MIDI</strong> makes a file that music apps such as GarageBand and Logic can open. MIDI holds the notes, not the sound, so you choose new instruments on the other side. Each layer arrives as its own track.</p>
+    <h3>Play another app live</h3>
+    <p>Pea Soup Loop can also play instruments in another app as it loops:</p>
+    <ul>
+      <li>In the other app, choose <strong>Pea Soup Loop</strong> as the MIDI input.</li>
+      <li>Some apps and gear appear by name in Pea Soup Loop’s Settings, under Other music apps. Tap one so it says Sending.</li>
+      <li>To hear only the other instrument, set <strong>Sound from this app</strong> to Off.</li>
+    </ul>
+    <p>Lead is on MIDI channel 1, Harmony on 2, Bass on 3 and Drums on 10. The app sends notes but not its speed, so set the same speed in the other app if that matters.</p>
+  </section>
+
+  <section id="controls" class="ref">
+    <h2>Every control</h2>
+    <p>From the top of the screen to the bottom.</p>
+    <h3>Top</h3>
+    <dl>
+      <dt>The loop’s name</dt><dd>Opens Your loops.</dd>
+      <dt>The box with the mood and speed</dt><dd>Opens Settings.</dd>
+    </dl>
+    <h3>Layers and grid</h3>
+    <dl>
+      <dt>Lead, Harmony, Bass, Drums</dt><dd>Chooses the layer you’re editing. The others keep playing.</dd>
+      <dt>Tap a square</dt><dd>Adds a note, or removes the one there. When the loop is stopped, you hear the note you add.</dd>
+      <dt>Slide on a note</dt><dd>Changes its length. Drums have no length.</dd>
+      <dt>Hold a note</dt><dd>Opens This note: Length, Loudness (Soft, Medium, Loud) and Repeat (Once to 4 x). Holding an empty square adds a note first.</dd>
+    </dl>
+    <h3>Pages</h3>
+    <dl>
+      <dt>1, 2, 3 …</dt><dd>Shows that page. The small picture is what’s on it.</dd>
+      <dt>+</dt><dd>Adds an empty page at the end, up to eight.</dd>
+    </dl>
+    <h3>Sound and listening</h3>
+    <dl>
+      <dt>Sound</dt><dd>Changes this layer’s sound, and has Write a part for me.</dd>
+      <dt>Hear all layers / Hear only</dt><dd>Plays everything, or only the layer you’re on.</dd>
+      <dt>Play all pages / Play only</dt><dd>Plays every page in order, or repeats the page you’re on.</dd>
+    </dl>
+    <h3>Bottom row</h3>
+    <dl>
+      <dt>Play / Stop</dt><dd>Play starts from page 1, or from the page you’re on when it’s set to play only that page.</dd>
+      <dt>Undo</dt><dd>Takes back the last change, up to 60 of them. Everything you do in one card counts as one change. Opening another loop clears the list.</dd>
+      <dt>Copy page</dt><dd>Puts a copy right after this page and takes you there.</dd>
+      <dt>Clear page / Remove page</dt><dd>Empties all four layers, then removes the page if it’s already empty. A loop always keeps one page.</dd>
+    </dl>
+    <h3>Settings</h3>
+    <dl>
+      <dt>Mood</dt><dd>The scale: Bright, Dark, Dreamy or Spooky. Saved with the loop.</dd>
+      <dt>Starting note</dt><dd>The note on the bottom row, from C up to B. Saved with the loop.</dd>
+      <dt>Speed</dt><dd>60 to 200 beats per minute. Saved with the loop.</dd>
+      <dt>Colors</dt><dd>Thirteen color sets, for the whole app. In most of them the layers get their own colors.</dd>
+      <dt>Other music apps</dt><dd>Turns sending on or off for each app or instrument listed.</dd>
+      <dt>Sound from this app</dt><dd>Off silences the app itself. It still sends notes to other apps.</dd>
+    </dl>
+    <h3>Your loops</h3>
+    <dl>
+      <dt>Name</dt><dd>Up to 16 characters.</dd>
+      <dt>Share MIDI</dt><dd>Makes a MIDI file of the whole loop.</dd>
+      <dt>New loop</dt><dd>Starts empty, or from one of the eight starters.</dd>
+      <dt>How it works</dt><dd>A short reminder of the basics.</dd>
+      <dt>Open another</dt><dd>Your other loops. The x deletes one, after asking. That can’t be undone. The loop you have open can’t be deleted.</dd>
+    </dl>
+  </section>
+
+  <section id="help" class="ref">
+    <h2>If something seems wrong</h2>
+    <dl>
+      <dt>I hear nothing</dt><dd>Turn the volume up, then check that Sound from this app is On in Settings. If the button says Hear only or Play only, that layer or page may be empty.</dd>
+      <dt>One of my layers is missing</dt><dd>Hear only is probably on. Tap it so it says Hear all layers.</dd>
+      <dt>My second page never plays</dt><dd>Play only is on. Tap it so it says Play all pages.</dd>
+      <dt>There’s a silent gap in my loop</dt><dd>An empty page still takes its eight steps. Go to it and tap Remove page.</dd>
+      <dt>My tune sounds different, and I didn’t move anything</dt><dd>The mood or starting note changed. Undo puts it back.</dd>
+      <dt>I can’t make a note longer</dt><dd>It has reached the next note in its row or the edge of the page.</dd>
+      <dt>It stopped while I was in another app</dt><dd>A loop keeps playing when you leave, for up to 30 minutes. A phone call also stops it.</dd>
+      <dt>The app won’t turn sideways</dt><dd>On iPhone it’s upright only. On iPad it turns.</dd>
+    </dl>
+  </section>
+
+  <section id="words">
+    <h2>Words you’ll meet elsewhere</h2>
+    <p>Other sequencers do the same things under other names. If you watch a tutorial or try another app, this is the translation.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Here</th><th>Elsewhere</th></tr></thead>
+      <tbody>
+        <tr><th>Layer</th><td>Track or part</td></tr>
+        <tr><th>Page</th><td>Pattern. This one is one bar long: eight steps, or four beats. Each step is an <em>eighth note</em>.</td></tr>
+        <tr><th>Speed</th><td>Tempo, or BPM</td></tr>
+        <tr><th>Mood</th><td>Scale or mode</td></tr>
+        <tr><th>Starting note</th><td>Root, or key. “A Dark” here is “A minor” elsewhere.</td></tr>
+        <tr><th>Loudness</th><td>Velocity</td></tr>
+        <tr><th>Repeat</th><td>Ratchet, roll or retrigger</td></tr>
+        <tr><th>Length</th><td>Gate or note length</td></tr>
+        <tr><th>Hear only</th><td>Solo</td></tr>
+        <tr><th>The moving column</th><td>Playhead</td></tr>
+      </tbody>
+    </table></div>
+    <p>Many sequencers have sixteen steps to a bar instead of eight, so their steps go by twice as fast. To copy a sixteen-step pattern here, use two pages and double the speed, if it stays under 200.</p>
+  </section>
+</main>
+</div>
+<footer><div class="wrap">In these grids, arrow keys move, Space adds or removes a note, and Shift and Enter opens its card.</div></footer>
+</body>
+</html>

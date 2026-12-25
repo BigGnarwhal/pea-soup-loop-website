@@ -1,0 +1,131 @@
+/* The app's four Classic greens (Sources/UI/Palette.swift) and nothing else. */
+@font-face { font-family: 'Split Pea'; src: url('split-pea.ttf') format('truetype'); font-display: swap; }
+:root {
+  --ink: #0F380F; --shade: #306230; --faint: #8BAC0F; --paper: #9BBC0F;
+  /* Split Pea is ten units to the em: multiples of 10px keep every pixel whole. */
+  --pixel: 'Split Pea', Verdana, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--paper); scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+/* Verdana was drawn for coarse screens, so it sits well beside the pixel lettering. */
+body { color: var(--ink); font: 16px/1.65 Verdana, 'DejaVu Sans', sans-serif; }
+a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+a:hover { background: var(--ink); color: var(--paper); }
+h1, h2, h3 { font-family: var(--pixel); font-weight: 400; line-height: 1.1; text-wrap: balance; -webkit-font-smoothing: none; }
+h2 { font-size: 40px; }
+h3 { font-size: 20px; line-height: 1.3; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+::selection { background: var(--ink); color: var(--paper); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.wrap { max-width: 1120px; margin: auto; padding-inline: 24px; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 12px; top: 12px; z-index: 9; background: var(--paper); padding: 8px; }
+
+.top { display: flex; align-items: center; gap: 12px 24px; padding-block: 20px; }
+.top a { font: 20px/1 var(--pixel); text-decoration: none; display: flex; align-items: center; gap: 12px; padding: 6px; margin: -6px; }
+.top a + a { margin-left: auto; text-decoration: underline; text-decoration-thickness: 2px; }
+.top img { width: 40px; height: 40px; image-rendering: pixelated; }
+
+/* Home */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 64px; align-items: start; padding-block: 40px 96px; }
+.hero h1 { font-size: 100px; line-height: .95; }
+.hero p { max-width: 34ch; margin-top: 28px; font-size: 18px; }
+.hero .small { font-size: 15px; }
+.go { display: inline-block; font: 20px/1.3 var(--pixel); background: var(--ink); color: var(--paper); padding: 16px 20px; text-decoration: none; box-shadow: 0 -2px var(--ink), 0 2px var(--ink), -2px 0 var(--ink), 2px 0 var(--ink); }
+.go:hover { background: var(--paper); color: var(--ink); }
+.dark { background: var(--ink); color: var(--paper); padding-block: 72px 80px; position: relative; }
+/* The app shades by dropping out every other block, never by mixing colors. */
+.dark::before { content: ''; position: absolute; inset: -24px 0 auto; height: 24px; background: repeating-conic-gradient(var(--ink) 0 25%, transparent 0 50%) 0 0 / 8px 8px; }
+.dark a:hover { background: var(--paper); color: var(--ink); }
+.dark :focus-visible { outline-color: var(--paper); }
+.contents { list-style: none; padding: 0; margin-top: 32px; columns: 2; column-gap: 64px; }
+.contents li { break-inside: avoid; padding-block: 10px; }
+.contents a { font: 20px/1.3 var(--pixel); }
+.contents p { font-size: 15px; }
+.facts { padding-block: 80px 96px; }
+.facts dl { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 64px; margin-top: 32px; }
+.facts dt { font: 20px/1.3 var(--pixel); }
+.facts dd { margin-top: 4px; max-width: 46ch; }
+footer { border-top: 2px solid var(--ink); padding-block: 24px 48px; font-size: 14px; }
+
+/* Guide */
+.guide { display: grid; grid-template-columns: 220px minmax(0, 640px); gap: 80px; padding-block: 32px 96px; }
+.guide nav { position: sticky; top: 24px; align-self: start; font-size: 14px; }
+.guide nav h3 { margin-top: 0; } .guide nav ol { padding-left: 24px; margin-top: 8px; } .guide nav ul { list-style: none; padding: 0; margin-top: 16px; }
+.guide nav li { padding-block: 3px; } .guide nav a { text-decoration: none; } .guide nav a:hover { text-decoration: underline; }
+.guide h1 { font-size: 60px; }
+.guide section { padding-top: 88px; }
+.guide h2 { margin-bottom: 20px; }
+.guide h2 + p, .guide h1 + p { font-size: 18px; }
+.guide h1 + p { margin-top: 20px; }
+.guide h3 { margin-top: 32px; }
+.guide p + p, .guide .widget + p, .guide .scroll + p, .guide ul { margin-top: 16px; }
+.guide li + li { margin-top: 6px; }
+.guide table { border-collapse: collapse; width: 100%; margin-top: 24px; font-size: 15px; }
+.guide th, .guide td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; border-bottom: 2px solid var(--faint); }
+.guide thead th { border-color: var(--ink); } .guide tbody th { white-space: nowrap; }
+.guide td b { background: var(--ink); color: var(--paper); padding: 0 4px; font-weight: 400; }
+.scroll { overflow-x: auto; }
+.ref dl { margin-top: 12px; } .ref dt { font-weight: 700; margin-top: 14px; } .ref dd { margin: 0; }
+
+/* The playable grid */
+.widget { --gap: 8px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 28px; font-family: var(--pixel); font-size: 20px; line-height: 1; -webkit-font-smoothing: none; }
+.hero .widget { margin-top: 0; }
+.row { display: flex; flex-wrap: wrap; gap: var(--gap); }
+.row > * { flex: 1 1 0; }
+.row.four { display: grid; grid-template-columns: repeat(4, 1fr); }
+.jump { display: none; margin-top: 20px; } .jump summary { font: 20px/1.3 var(--pixel); cursor: pointer; padding-block: 8px; } .jump li { padding-block: 4px; }
+/* A border made of four shadows leaves one pixel out of each corner, like the app's boxes. */
+.btn { font: inherit; color: var(--ink); background: var(--paper); border: 0; border-radius: 0; margin: 2px; padding: 8px 4px; min-height: 44px; cursor: pointer; touch-action: manipulation;
+  box-shadow: 0 -2px var(--ink), 0 2px var(--ink), -2px 0 var(--ink), 2px 0 var(--ink); }
+.btn.on, .btn:active:not(:disabled) { background: var(--ink); color: var(--paper); }
+.btn.on:active { background: var(--paper); color: var(--ink); }
+.btn:disabled { color: var(--shade); box-shadow: none; cursor: default; }
+.btn:focus-visible { outline-offset: 4px; }
+.tab { display: grid; justify-items: center; gap: 8px; padding-block: 10px 8px; }
+.icon { width: 18px; height: 14px; image-rendering: pixelated; }
+.play { flex-grow: 1.5; }
+.grid { display: grid; grid-template-columns: 30px 1fr; }
+.drums .grid { grid-template-columns: 64px 1fr; }
+.names { display: grid; grid-auto-rows: 1fr; padding-block: 2px; } .names span { align-self: center; }
+.board { position: relative; height: 372px; } .drums .board { height: 260px; }
+.board canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* pan-y: a finger can still scroll the page from here. */
+.cells { position: absolute; inset: 2px; display: grid; grid-template-columns: repeat(8, 1fr); touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; cursor: pointer; }
+.cells button { background: none; border: 0; padding: 0; min-width: 0; min-height: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.cells button:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; box-shadow: inset 0 0 0 5px var(--paper); }
+.pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); max-width: 100%; }
+.pages .btn { display: grid; gap: 6px; justify-items: center; align-content: center; padding: 8px 5px 5px; min-height: 52px; }
+.pages canvas { width: 100%; height: 22px; }
+.pages .playing { background-image: linear-gradient(currentColor, currentColor); background-size: calc(100% - 8px) 3px; background-position: 4px 2px; background-repeat: no-repeat; }
+.steppers { gap: 16px 24px; } .steppers > * { flex-basis: 180px; }
+.stepper { display: grid; grid-template-columns: 48px 1fr 48px; align-items: center; gap: 8px; text-align: center; }
+.stepper .title { grid-column: 1 / -1; text-align: left; } .choice { display: grid; gap: 8px; }
+.card { display: grid; gap: 16px; padding: 18px; margin: 2px; box-shadow: 0 -2px var(--ink), 0 2px var(--ink), -2px 0 var(--ink), 2px 0 var(--ink); }
+.card[hidden] { display: none; } .widget h3 { margin: 0; }
+.goals { border-top: 2px solid var(--ink); padding-top: 16px; margin-top: 4px; }
+.goals ol { list-style: none; padding: 0; margin-top: 10px; }
+.goals li, .praise { font: 15px/1.5 Verdana, 'DejaVu Sans', sans-serif; -webkit-font-smoothing: auto; }
+.goals li { display: grid; grid-template-columns: 18px 1fr; gap: 12px; position: relative; }
+.box { width: 16px; height: 16px; margin-top: 3px; border: 2px solid var(--ink); }
+.met .box { background: var(--ink); box-shadow: inset 0 0 0 2px var(--paper); }
+.praise:not(:empty) { margin-top: 14px; padding: 14px; background: var(--ink); color: var(--paper); }
+noscript p { padding: 16px; border: 2px solid var(--ink); margin-top: 24px; }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-block: 24px 80px; }
+  .hero h1 { font-size: 70px; } .hero p { max-width: 46ch; margin-top: 18px; }
+  .guide { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 16px; }
+  .guide > nav { display: none; } .jump { display: block; }
+}
+@media (max-width: 600px) {
+  .wrap { padding-inline: 16px; }
+  h2 { font-size: 30px; } .guide h1 { font-size: 50px; }
+  .row.starters { grid-template-columns: 1fr 1fr; }
+  .contents { columns: 1; } .facts dl { grid-template-columns: 1fr; gap: 24px; }
+  .top .long { display: none; }
+  .guide section { padding-top: 72px; }
+  .guide th, .guide td { padding-right: 10px; }
+}
+@media (min-width: 901px) { html { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
