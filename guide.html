@@ -30,6 +30,7 @@
     <li><a href="#share">Save and share</a></li>
   </ol>
   <ul>
+    <li><a href="#more">More controls (optional)</a></li>
     <li><a href="#controls">Every control</a></li>
     <li><a href="#help">If something seems wrong</a></li>
     <li><a href="#words">Words you’ll meet elsewhere</a></li>
@@ -51,6 +52,7 @@
     <li><a href="#share">Save and share</a></li>
   </ol>
   <ul>
+    <li><a href="#more">More controls (optional)</a></li>
     <li><a href="#controls">Every control</a></li>
     <li><a href="#help">If something seems wrong</a></li>
     <li><a href="#words">Words you’ll meet elsewhere</a></li>
@@ -146,7 +148,7 @@
     <h2>8. Save and share</h2>
     <p>There is no save button. The app saves about a second after each change. To see your loops, tap the loop’s name at the top left. There you can rename this one, start another, or open an old one.</p>
     <h3>Send a file</h3>
-    <p><strong>Share MIDI</strong> makes a file that music apps such as GarageBand and Logic can open. MIDI holds the notes, not the sound, so you choose new instruments on the other side. Each layer arrives as its own track.</p>
+    <p><strong>Share MIDI</strong> makes a file that music apps such as GarageBand and Logic can open. MIDI holds the notes, not the sound, so you choose new instruments on the other side. Page moods and Octave come along, but other changes to a sound don’t. Each layer arrives as its own track.</p>
     <h3>Play another app live</h3>
     <p>Pea Soup Loop can also play instruments in another app as it loops:</p>
     <ul>
@@ -157,13 +159,44 @@
     <p>Lead is on MIDI channel 1, Harmony on 2, Bass on 3 and Drums on 10. The app sends notes but not its speed, so set the same speed in the other app if that matters.</p>
   </section>
 
+  <section id="more">
+    <h2>More controls (optional)</h2>
+    <p>You can make whole songs without this part. Come back when you catch yourself thinking “I like this sound, but I wish it were softer.”</p>
+    <p>Open Settings, go to the bottom and turn <strong>More controls</strong> on. It adds rows to two cards: Sound and Settings. Turning it off hides the rows again and leaves your loops as they are.</p>
+
+    <h3>Tweak this sound</h3>
+    <p>Choose Lead, Harmony or Bass, then tap <strong>Sound</strong>. The new rows are at the bottom, already set to how the sound is now. Change one row at a time and listen. If the loop is stopped, each change plays you a few notes.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>Row</th><th>What you hear</th></tr></thead>
+      <tbody>
+        <tr><th>Tone</th><td>What the sound is made of. Lead and Harmony have Thin, Bright, Full and Soft. Bass has Round, Buzzy, Deep and Full. The Bell and Organ sounds offer Organ in place of Full.</td></tr>
+        <tr><th>Shape</th><td>What happens after a note starts. Fade gets quieter until the note ends. Pluck dies away fast, like a guitar string, however long the note is. Hold stays level.</td></tr>
+        <tr><th>Wobble</th><td>The note bends slightly up and down, like a singer’s voice. Light or Heavy. You hear it best on long notes.</td></tr>
+        <tr><th>Sparkle</th><td>Flips very fast between the note and the same note higher up. It’s the classic old game trick.</td></tr>
+        <tr><th>Drop onto the note</th><td>Starts too high and falls into place almost at once. Small adds a little kick to the start, Big adds more.</td></tr>
+        <tr><th>Volume</th><td>Makes the whole layer Quiet, Normal or Loud. Try this first when one layer drowns out the rest.</td></tr>
+        <tr><th>Octave</th><td>Moves the whole layer Low or High. The tune is the same, only deeper or higher.</td></tr>
+      </tbody>
+    </table></div>
+    <p>A first one to try: a Lead with Shape on Hold and Wobble on Light, playing a few long notes.</p>
+    <p>A changed sound gets a + after its name, like “Classic +”. <strong>Back to Classic</strong>, or whichever sound you started from, undoes the changes on that layer. Picking any sound from the list clears them too.</p>
+
+    <h3>Tweak a drum</h3>
+    <p>On the Drums layer, the Sound card lets you change each drum by itself. Pick Kick, Snare, Hat or Crash, then set its <strong>Length</strong>, <strong>Pitch</strong> and <strong>Volume</strong>. A Long, Low Kick booms. A Short, High Snare snaps. If the Hats are tiring your ears, make them Quiet.</p>
+
+    <h3>A mood for each page</h3>
+    <p>Usually every page follows the loop’s mood. With More controls on, Settings also shows <strong>Mood on page 1</strong>, or whichever page you’re on. Choose a mood there and only that page changes. <strong>Same as the loop</strong> puts it back.</p>
+    <p>Try it: make a page you like in Bright, tap Copy page, then set page 2 to Dark. The squares are identical, but the second time around the tune turns sad.</p>
+    <p>The starting note stays the same on every page, so the pages still belong together. The box at the top right shows the mood of the page you’re looking at.</p>
+  </section>
+
   <section id="controls" class="ref">
     <h2>Every control</h2>
     <p>From the top of the screen to the bottom.</p>
     <h3>Top</h3>
     <dl>
       <dt>The loop’s name</dt><dd>Opens Your loops.</dd>
-      <dt>The box with the mood and speed</dt><dd>Opens Settings.</dd>
+      <dt>The box with the mood and speed</dt><dd>Opens Settings. The mood shown is the one for the page you’re on.</dd>
     </dl>
     <h3>Layers and grid</h3>
     <dl>
@@ -179,7 +212,7 @@
     </dl>
     <h3>Sound and listening</h3>
     <dl>
-      <dt>Sound</dt><dd>Changes this layer’s sound, and has Write a part for me.</dd>
+      <dt>Sound</dt><dd>Changes this layer’s sound, and has Write a part for me. A + after the name means you’ve changed the sound. With <a href="#more">More controls</a> on, the rows for changing it are here.</dd>
       <dt>Hear all layers / Hear only</dt><dd>Plays everything, or only the layer you’re on.</dd>
       <dt>Play all pages / Play only</dt><dd>Plays every page in order, or repeats the page you’re on.</dd>
     </dl>
@@ -188,16 +221,19 @@
       <dt>Play / Stop</dt><dd>Play starts from page 1, or from the page you’re on when it’s set to play only that page.</dd>
       <dt>Undo</dt><dd>Takes back the last change, up to 60 of them. Everything you do in one card counts as one change. Opening another loop clears the list.</dd>
       <dt>Copy page</dt><dd>Puts a copy right after this page and takes you there.</dd>
-      <dt>Clear page / Remove page</dt><dd>Empties all four layers, then removes the page if it’s already empty. A loop always keeps one page.</dd>
+      <dt>Clear page / Remove page</dt><dd>Empties all four layers, then removes the page if it’s already empty. A loop always keeps one page. Clearing a page keeps its mood.</dd>
     </dl>
     <h3>Settings</h3>
     <dl>
-      <dt>Mood</dt><dd>The scale: Bright, Dark, Dreamy or Spooky. Saved with the loop.</dd>
+      <dt>Mood</dt><dd>The scale: Bright, Dark, Dreamy or Spooky. Saved with the loop. Pages with their own mood don’t follow it.</dd>
+      <dt>Mood on page 1, 2, 3 …</dt><dd>Only with More controls on. Gives the page you’re on its own mood. Saved with the loop.</dd>
+      <dt>Use one mood for all</dt><dd>Appears when More controls is off and a page still has its own mood. Makes every page follow the loop again.</dd>
       <dt>Starting note</dt><dd>The note on the bottom row, from C up to B. Saved with the loop.</dd>
       <dt>Speed</dt><dd>60 to 200 beats per minute. Saved with the loop.</dd>
       <dt>Colors</dt><dd>Thirteen color sets, for the whole app. In most of them the layers get their own colors.</dd>
       <dt>Other music apps</dt><dd>Turns sending on or off for each app or instrument listed.</dd>
       <dt>Sound from this app</dt><dd>Off silences the app itself. It still sends notes to other apps.</dd>
+      <dt>More controls</dt><dd>Shows or hides the rows for changing sounds, drums and page moods. Off to begin with, and the same for all your loops.</dd>
     </dl>
     <h3>Your loops</h3>
     <dl>
@@ -217,6 +253,9 @@
       <dt>My second page never plays</dt><dd>Play only is on. Tap it so it says Play all pages.</dd>
       <dt>There’s a silent gap in my loop</dt><dd>An empty page still takes its eight steps. Go to it and tap Remove page.</dd>
       <dt>My tune sounds different, and I didn’t move anything</dt><dd>The mood or starting note changed. Undo puts it back.</dd>
+      <dt>One page ignores the mood I chose</dt><dd>That page has its own mood. In Settings, tap Same as the loop, or Use one mood for all if More controls is off.</dd>
+      <dt>I turned More controls off, but my changes are still there</dt><dd>The switch only hides the rows. To undo the changes, open Sound on that layer and tap the button that starts with Back to.</dd>
+      <dt>The changes I made to a sound are gone</dt><dd>Picking a sound from the list clears them, even if it’s the same sound. If you made them before opening the card this time, close it and tap Undo.</dd>
       <dt>I can’t make a note longer</dt><dd>It has reached the next note in its row or the edge of the page.</dd>
       <dt>It stopped while I was in another app</dt><dd>A loop keeps playing when you leave, for up to 30 minutes. A phone call also stops it.</dd>
       <dt>The app won’t turn sideways</dt><dd>On iPhone it’s upright only. On iPad it turns.</dd>
@@ -238,6 +277,11 @@
         <tr><th>Repeat</th><td>Ratchet, roll or retrigger</td></tr>
         <tr><th>Length</th><td>Gate or note length</td></tr>
         <tr><th>Hear only</th><td>Solo</td></tr>
+        <tr><th>Tone</th><td>Waveform, or oscillator</td></tr>
+        <tr><th>Shape</th><td>Envelope</td></tr>
+        <tr><th>Wobble</th><td>Vibrato</td></tr>
+        <tr><th>Sparkle</th><td>Arpeggio. This one is just two notes, an octave apart.</td></tr>
+        <tr><th>Drop onto the note</th><td>Pitch envelope, or pitch sweep</td></tr>
         <tr><th>The moving column</th><td>Playhead</td></tr>
       </tbody>
     </table></div>

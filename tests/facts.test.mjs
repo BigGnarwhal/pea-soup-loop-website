@@ -64,6 +64,22 @@ test('other numbers the guide states', () => {
   assert.match(swift('UI/GridView'), /holdSeconds = 0\.45/)
   assert.equal([...swift('UI/Palette').matchAll(/Palette\("/g)].length, 13)
 })
+test('the More controls section matches the app', () => {
+  const card = swift('UI/CardView'), model = swift('App/AppModel'), loop = swift('Core/Loop'), tweaks = swift('Core/Tweaks')
+  const more = html('guide.html').match(/<section id="more">([\s\S]*?)<\/section>/)[1]
+  const part = (a, b) => card.slice(card.indexOf(a), card.indexOf(b))
+  const titles = s => [...s.matchAll(/Choices\(title: "([^"]+)"/g)].map(m => m[1])
+  const rows = [...more.matchAll(/<tr><th>([^<]+)<\/th><td>/g)].map(m => m[1])
+  assert.deepEqual(rows, titles(part('private struct SoundTweaks', 'private struct DrumTweaks')))
+  assert.deepEqual(titles(part('private struct DrumTweaks', 'private struct HelpCard')), ['Drum', 'Length', 'Pitch', 'Volume'])
+  for (const words of ['Tweak this sound', 'Tweak a drum', 'More controls', 'Same as the loop', 'Use one mood for all', 'Back to ', 'Mood on page '])
+    assert.ok(card.includes(words) && html('guide.html').includes(words), words)
+  assert.match(tweaks, /layer == \.bass \? \[\.round, \.buzzy, \.deep, \.full\] : \[\.thin, \.bright, base == \.organ \? \.organ : \.full, \.soft\]/)
+  assert.match(model, /moreControls = defaults\.bool\(forKey: "moreControls"\)/)      // off until turned on
+  assert.match(model, /pages\[page\]\.layers = Page\(\)\.layers/)                    // clearing keeps the mood
+  assert.match(loop, /pages\[page\]\.mood \?\? mood/)
+  assert.match(loop, /isTweaked\(layer\) \? " \+"/)
+})
 test('every sound renders cleanly', () => {
   for (let layer = 0; layer < 4; layer++) C.SOUND_NAMES[layer].forEach((_, i) => {
     const loop = C.newLoop(); loop.sounds[layer] = i
