@@ -1,6 +1,6 @@
 # Pea Soup Loop website
 
-The site and user guide for Pea Soup Loop (the app's code is in `../pocket-loop`). Plain HTML, CSS and
+The site and user guide for Pea Soup Loop (the app's code is in `../pea-soup-loop`). Plain HTML, CSS and
 JavaScript, no build step and no packages. All links are relative, so it works from any host or subfolder.
 
     python3 -m http.server 4180      # then open http://localhost:4180
