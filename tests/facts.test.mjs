@@ -1,12 +1,12 @@
 // Checks what the site says and plays against the app's own code.
-//   node --test        (needs ../pocket-loop, or POCKET_LOOP=/path/to/it)
+//   node --test        (needs ../pea-soup-loop, or POCKET_LOOP=/path/to/it)
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import * as C from '../js/core.js'
 import { voice, render } from '../js/synth.js'
 
-const app = process.env.POCKET_LOOP ?? new URL('../../pocket-loop', import.meta.url).pathname
+const app = process.env.POCKET_LOOP ?? new URL('../../pea-soup-loop', import.meta.url).pathname
 const swift = f => readFileSync(`${app}/Sources/${f}.swift`, 'utf8')
 const html = f => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8')
 const list = s => JSON.parse(`[${s}]`)
